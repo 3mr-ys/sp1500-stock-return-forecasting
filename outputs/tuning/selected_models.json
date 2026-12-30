@@ -1,0 +1,48 @@
+{
+    "selected_models": {
+        "RF": {
+            "candidate_id": "RF_05",
+            "version": "V1",
+            "settings": {
+                "n_estimators": 150,
+                "max_depth": 4,
+                "min_samples_leaf": 200,
+                "max_features": 0.66,
+                "max_samples": 0.3
+            },
+            "pooled_RMSE": 0.05297905476066157,
+            "Skill_HM": -0.0018525676928973223,
+            "fixed_epochs": null
+        },
+        "GB": {
+            "candidate_id": "GB_08",
+            "version": "V1",
+            "settings": {
+                "learning_rate": 0.05,
+                "max_iter": 50,
+                "max_depth": 2,
+                "min_samples_leaf": 500,
+                "l2_regularization": 10.0
+            },
+            "pooled_RMSE": 0.05296236224853759,
+            "Skill_HM": -0.0012213445947000245,
+            "fixed_epochs": null
+        },
+        "LSTM": {
+            "candidate_id": "LSTM_07",
+            "version": "V1",
+            "settings": {
+                "units": 64,
+                "learning_rate": 0.0003,
+                "dropout": 0.1,
+                "batch_size": 1024
+            },
+            "pooled_RMSE": 0.0529198298492049,
+            "Skill_HM": 0.00038610813853368064,
+            "fixed_epochs": 1
+        }
+    },
+    "novelty_base_family": "LSTM",
+    "selection_period": "2022-2023",
+    "selection_metric": "pooled_RMSE"
+}

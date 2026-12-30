@@ -1,0 +1,7 @@
+ticker,cik,sec_cik,sec_name,cik_conflict,resolved_cik,exclusion_reason
+CWEN-A,0001567683,,,False,0001567683,No available price history
+INDV,0001625297,,,False,0001625297,Unresolved corporate succession
+NAVI,0001593538,0002152623,"Navient Holdings, Inc.",True,,Unresolved CIK
+NWE,,,,False,,Unresolved CIK
+SUPN,0001625297,0001625297,"Supernus, Inc.",False,0001625297,Unresolved corporate succession
+TCBI,,,,False,,Unresolved CIK

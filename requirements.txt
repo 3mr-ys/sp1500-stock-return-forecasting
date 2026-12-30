@@ -1,0 +1,14 @@
+# Match the recorded research environment where possible (Python 3.11)
+numpy==1.26.4
+pandas==2.3.3
+scikit-learn==1.6.1
+tensorflow==2.16.2
+keras==3.10.0
+matplotlib==3.9.4
+scipy==1.13.1
+pyarrow==21.0.0
+joblib==1.5.3
+tqdm==4.70.1
+threadpoolctl
+jupyterlab
+ipykernel

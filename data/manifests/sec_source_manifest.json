@@ -1,0 +1,5 @@
+{
+    "file": "company-tickers",
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "sha256": "e7c4b10f0d1e52e297fa568f45895ae795136bc5424d109a7bd2a5ac775dae9b"
+}

@@ -1,0 +1,24 @@
+# Local or redistributed market data and generated binary artifacts
+data/raw/
+data/interim/
+data/processed/
+*.parquet
+*.joblib
+*.keras
+*.h5
+*.pkl
+*.pickle
+*.pth
+*.pt
+*.zip
+# Editor, environments, and caches
+.env
+.venv/
+venv/
+.vscode/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+__MACOSX/

@@ -1,0 +1,15 @@
+{
+    "family": "RF",
+    "settings": {
+        "n_estimators": 150,
+        "max_depth": 10,
+        "min_samples_leaf": 200,
+        "max_features": 0.66,
+        "max_samples": 0.6
+    },
+    "fit_rows": 300000,
+    "seed": 42,
+    "cutoff": "2023-01-01",
+    "best_epoch": null,
+    "fit_seconds": 325.08890183316544
+}

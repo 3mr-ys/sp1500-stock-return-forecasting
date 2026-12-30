@@ -1,0 +1,497 @@
+{
+    "signature": "cbe00f2f631193d079a261a3347ee7ad0b24f1b052f714628f2034a8c1152057",
+    "dependencies": {
+        "experiment_config": {
+            "split_seed": 20261202,
+            "model_seed": 42,
+            "window": 21,
+            "horizon": 5,
+            "V1_features": [
+                "ret_1",
+                "ret_5",
+                "ret_21",
+                "ret_63",
+                "ret_252"
+            ],
+            "V2_features": [
+                "ret_1",
+                "ret_5",
+                "ret_21",
+                "ret_63",
+                "ret_252",
+                "volume_ratio",
+                "vol_5",
+                "vol_21",
+                "vol_63",
+                "drawdown_63"
+            ],
+            "screen_years": [
+                2019,
+                2020,
+                2021
+            ],
+            "tune_years": [
+                2022,
+                2023
+            ],
+            "calibration_year": 2024,
+            "final_test_start": "2025-01-01",
+            "final_test_end": "2026-11-17",
+            "screen_cap": 100000,
+            "tune_cap": 300000,
+            "calibration_cap": 600000,
+            "final_cap": 600000,
+            "clip_quantiles": [
+                0.005,
+                0.995
+            ],
+            "primary_policy": "confirmed_only",
+            "selection_metric": "pooled_RMSE",
+            "flatten_order": "oldest_to_newest",
+            "previous_test_overlap": "excluded_mapped_issuers",
+            "source_hashes": {
+                "engineered_features.parquet": "54512c61d8626d4a1286b7a7af4e7a73d5c113098a9d13b4a312d7e53541c434",
+                "issuer_split.csv": "756196c8edb3653316371508a6bc399f82aabf2cf38e03f3186c9b6122bb473e",
+                "fold_indices.npz": "06deee7e443d2f0b93d7c348fe2e66c79c78d935724300b2d80170f4dc85296b",
+                "feature_config.json": "14bd7ae4d6d4337eb3c7832ae58a4899925f1b6e2c8a8efbb6c1b78fedfb6843"
+            }
+        },
+        "candidates": {
+            "RF": [
+                {
+                    "candidate_id": "RF_00",
+                    "is_default": true,
+                    "settings": {
+                        "n_estimators": 150,
+                        "max_depth": 6,
+                        "min_samples_leaf": 200,
+                        "max_features": 0.5,
+                        "max_samples": 0.5
+                    }
+                },
+                {
+                    "candidate_id": "RF_01",
+                    "is_default": false,
+                    "settings": {
+                        "n_estimators": 150,
+                        "max_depth": 10,
+                        "min_samples_leaf": 200,
+                        "max_features": 0.66,
+                        "max_samples": 0.5
+                    }
+                },
+                {
+                    "candidate_id": "RF_02",
+                    "is_default": false,
+                    "settings": {
+                        "n_estimators": 300,
+                        "max_depth": 4,
+                        "min_samples_leaf": 500,
+                        "max_features": 0.5,
+                        "max_samples": 0.5
+                    }
+                },
+                {
+                    "candidate_id": "RF_03",
+                    "is_default": false,
+                    "settings": {
+                        "n_estimators": 300,
+                        "max_depth": 6,
+                        "min_samples_leaf": 200,
+                        "max_features": 0.5,
+                        "max_samples": 0.5
+                    }
+                },
+                {
+                    "candidate_id": "RF_04",
+                    "is_default": false,
+                    "settings": {
+                        "n_estimators": 150,
+                        "max_depth": 6,
+                        "min_samples_leaf": 50,
+                        "max_features": 0.66,
+                        "max_samples": 0.3
+                    }
+                },
+                {
+                    "candidate_id": "RF_05",
+                    "is_default": false,
+                    "settings": {
+                        "n_estimators": 150,
+                        "max_depth": 4,
+                        "min_samples_leaf": 200,
+                        "max_features": 0.66,
+                        "max_samples": 0.3
+                    }
+                },
+                {
+                    "candidate_id": "RF_06",
+                    "is_default": false,
+                    "settings": {
+                        "n_estimators": 150,
+                        "max_depth": 10,
+                        "min_samples_leaf": 200,
+                        "max_features": 0.66,
+                        "max_samples": 0.6
+                    }
+                },
+                {
+                    "candidate_id": "RF_07",
+                    "is_default": false,
+                    "settings": {
+                        "n_estimators": 150,
+                        "max_depth": 4,
+                        "min_samples_leaf": 200,
+                        "max_features": 0.66,
+                        "max_samples": 0.6
+                    }
+                },
+                {
+                    "candidate_id": "RF_08",
+                    "is_default": false,
+                    "settings": {
+                        "n_estimators": 300,
+                        "max_depth": 10,
+                        "min_samples_leaf": 50,
+                        "max_features": 0.33,
+                        "max_samples": 0.5
+                    }
+                },
+                {
+                    "candidate_id": "RF_09",
+                    "is_default": false,
+                    "settings": {
+                        "n_estimators": 300,
+                        "max_depth": 10,
+                        "min_samples_leaf": 500,
+                        "max_features": 0.66,
+                        "max_samples": 0.5
+                    }
+                },
+                {
+                    "candidate_id": "RF_10",
+                    "is_default": false,
+                    "settings": {
+                        "n_estimators": 300,
+                        "max_depth": 6,
+                        "min_samples_leaf": 50,
+                        "max_features": 0.5,
+                        "max_samples": 0.5
+                    }
+                },
+                {
+                    "candidate_id": "RF_11",
+                    "is_default": false,
+                    "settings": {
+                        "n_estimators": 300,
+                        "max_depth": 4,
+                        "min_samples_leaf": 50,
+                        "max_features": 0.66,
+                        "max_samples": 0.3
+                    }
+                }
+            ],
+            "GB": [
+                {
+                    "candidate_id": "GB_00",
+                    "is_default": true,
+                    "settings": {
+                        "learning_rate": 0.05,
+                        "max_iter": 200,
+                        "max_depth": 3,
+                        "min_samples_leaf": 200,
+                        "l2_regularization": 1.0
+                    }
+                },
+                {
+                    "candidate_id": "GB_01",
+                    "is_default": false,
+                    "settings": {
+                        "learning_rate": 0.1,
+                        "max_iter": 100,
+                        "max_depth": 2,
+                        "min_samples_leaf": 200,
+                        "l2_regularization": 1.0
+                    }
+                },
+                {
+                    "candidate_id": "GB_02",
+                    "is_default": false,
+                    "settings": {
+                        "learning_rate": 0.05,
+                        "max_iter": 100,
+                        "max_depth": 3,
+                        "min_samples_leaf": 100,
+                        "l2_regularization": 1.0
+                    }
+                },
+                {
+                    "candidate_id": "GB_03",
+                    "is_default": false,
+                    "settings": {
+                        "learning_rate": 0.05,
+                        "max_iter": 100,
+                        "max_depth": 2,
+                        "min_samples_leaf": 500,
+                        "l2_regularization": 1.0
+                    }
+                },
+                {
+                    "candidate_id": "GB_04",
+                    "is_default": false,
+                    "settings": {
+                        "learning_rate": 0.1,
+                        "max_iter": 200,
+                        "max_depth": 5,
+                        "min_samples_leaf": 200,
+                        "l2_regularization": 1.0
+                    }
+                },
+                {
+                    "candidate_id": "GB_05",
+                    "is_default": false,
+                    "settings": {
+                        "learning_rate": 0.02,
+                        "max_iter": 200,
+                        "max_depth": 5,
+                        "min_samples_leaf": 100,
+                        "l2_regularization": 1.0
+                    }
+                },
+                {
+                    "candidate_id": "GB_06",
+                    "is_default": false,
+                    "settings": {
+                        "learning_rate": 0.05,
+                        "max_iter": 400,
+                        "max_depth": 3,
+                        "min_samples_leaf": 500,
+                        "l2_regularization": 1.0
+                    }
+                },
+                {
+                    "candidate_id": "GB_07",
+                    "is_default": false,
+                    "settings": {
+                        "learning_rate": 0.1,
+                        "max_iter": 100,
+                        "max_depth": 5,
+                        "min_samples_leaf": 100,
+                        "l2_regularization": 10.0
+                    }
+                },
+                {
+                    "candidate_id": "GB_08",
+                    "is_default": false,
+                    "settings": {
+                        "learning_rate": 0.05,
+                        "max_iter": 50,
+                        "max_depth": 2,
+                        "min_samples_leaf": 500,
+                        "l2_regularization": 10.0
+                    }
+                },
+                {
+                    "candidate_id": "GB_09",
+                    "is_default": false,
+                    "settings": {
+                        "learning_rate": 0.05,
+                        "max_iter": 200,
+                        "max_depth": 3,
+                        "min_samples_leaf": 200,
+                        "l2_regularization": 0.0
+                    }
+                },
+                {
+                    "candidate_id": "GB_10",
+                    "is_default": false,
+                    "settings": {
+                        "learning_rate": 0.05,
+                        "max_iter": 50,
+                        "max_depth": 5,
+                        "min_samples_leaf": 100,
+                        "l2_regularization": 1.0
+                    }
+                },
+                {
+                    "candidate_id": "GB_11",
+                    "is_default": false,
+                    "settings": {
+                        "learning_rate": 0.02,
+                        "max_iter": 200,
+                        "max_depth": 2,
+                        "min_samples_leaf": 200,
+                        "l2_regularization": 0.0
+                    }
+                }
+            ],
+            "LSTM": [
+                {
+                    "candidate_id": "LSTM_00",
+                    "is_default": true,
+                    "settings": {
+                        "units": 32,
+                        "learning_rate": 0.001,
+                        "dropout": 0.0,
+                        "batch_size": 1024
+                    }
+                },
+                {
+                    "candidate_id": "LSTM_01",
+                    "is_default": false,
+                    "settings": {
+                        "units": 16,
+                        "learning_rate": 0.0001,
+                        "dropout": 0.1,
+                        "batch_size": 512
+                    }
+                },
+                {
+                    "candidate_id": "LSTM_02",
+                    "is_default": false,
+                    "settings": {
+                        "units": 64,
+                        "learning_rate": 0.0001,
+                        "dropout": 0.0,
+                        "batch_size": 512
+                    }
+                },
+                {
+                    "candidate_id": "LSTM_03",
+                    "is_default": false,
+                    "settings": {
+                        "units": 64,
+                        "learning_rate": 0.001,
+                        "dropout": 0.0,
+                        "batch_size": 512
+                    }
+                },
+                {
+                    "candidate_id": "LSTM_04",
+                    "is_default": false,
+                    "settings": {
+                        "units": 16,
+                        "learning_rate": 0.001,
+                        "dropout": 0.1,
+                        "batch_size": 512
+                    }
+                },
+                {
+                    "candidate_id": "LSTM_05",
+                    "is_default": false,
+                    "settings": {
+                        "units": 32,
+                        "learning_rate": 0.001,
+                        "dropout": 0.0,
+                        "batch_size": 512
+                    }
+                },
+                {
+                    "candidate_id": "LSTM_06",
+                    "is_default": false,
+                    "settings": {
+                        "units": 32,
+                        "learning_rate": 0.0001,
+                        "dropout": 0.1,
+                        "batch_size": 512
+                    }
+                },
+                {
+                    "candidate_id": "LSTM_07",
+                    "is_default": false,
+                    "settings": {
+                        "units": 64,
+                        "learning_rate": 0.0003,
+                        "dropout": 0.1,
+                        "batch_size": 1024
+                    }
+                }
+            ]
+        },
+        "selected_versions": {
+            "RF": "V1",
+            "GB": "V1",
+            "LSTM": "V1"
+        },
+        "baseline_registry": {
+            "screen_2019": {
+                "historical_mean": 0.0019595494747030482,
+                "fit_rows": 100000,
+                "evaluation_rows": 46930,
+                "max_fit_target_date": "2018-12-31",
+                "sample_hash": "917c0c510c27ca2939ba588c15cba8ccd1fb3a41cbbe11773f77de21b41027ef",
+                "source_hashes": {
+                    "engineered_features.parquet": "54512c61d8626d4a1286b7a7af4e7a73d5c113098a9d13b4a312d7e53541c434",
+                    "issuer_split.csv": "756196c8edb3653316371508a6bc399f82aabf2cf38e03f3186c9b6122bb473e",
+                    "fold_indices.npz": "06deee7e443d2f0b93d7c348fe2e66c79c78d935724300b2d80170f4dc85296b",
+                    "feature_config.json": "14bd7ae4d6d4337eb3c7832ae58a4899925f1b6e2c8a8efbb6c1b78fedfb6843"
+                }
+            },
+            "screen_2020": {
+                "historical_mean": 0.0023986999474965823,
+                "fit_rows": 100000,
+                "evaluation_rows": 47120,
+                "max_fit_target_date": "2019-12-31",
+                "sample_hash": "6a0bce3c85ab0df440e156dda597630e2c6758d97eabc7559c7fc4ae4a8ee807",
+                "source_hashes": {
+                    "engineered_features.parquet": "54512c61d8626d4a1286b7a7af4e7a73d5c113098a9d13b4a312d7e53541c434",
+                    "issuer_split.csv": "756196c8edb3653316371508a6bc399f82aabf2cf38e03f3186c9b6122bb473e",
+                    "fold_indices.npz": "06deee7e443d2f0b93d7c348fe2e66c79c78d935724300b2d80170f4dc85296b",
+                    "feature_config.json": "14bd7ae4d6d4337eb3c7832ae58a4899925f1b6e2c8a8efbb6c1b78fedfb6843"
+                }
+            },
+            "screen_2021": {
+                "historical_mean": 0.0021958085336836763,
+                "fit_rows": 100000,
+                "evaluation_rows": 46930,
+                "max_fit_target_date": "2020-12-31",
+                "sample_hash": "745c06b5451b9b32e3e0eb34e555e9bb9431434ae0c7fc10f83a591bfb673059",
+                "source_hashes": {
+                    "engineered_features.parquet": "54512c61d8626d4a1286b7a7af4e7a73d5c113098a9d13b4a312d7e53541c434",
+                    "issuer_split.csv": "756196c8edb3653316371508a6bc399f82aabf2cf38e03f3186c9b6122bb473e",
+                    "fold_indices.npz": "06deee7e443d2f0b93d7c348fe2e66c79c78d935724300b2d80170f4dc85296b",
+                    "feature_config.json": "14bd7ae4d6d4337eb3c7832ae58a4899925f1b6e2c8a8efbb6c1b78fedfb6843"
+                }
+            },
+            "tune_2022": {
+                "historical_mean": 0.0025384409805207595,
+                "fit_rows": 300000,
+                "evaluation_rows": 46740,
+                "max_fit_target_date": "2021-12-31",
+                "sample_hash": "8a7c0f229ca41ca12f47e0fb961fefda416850a20be5b877e174bf2af279a3f9",
+                "source_hashes": {
+                    "engineered_features.parquet": "54512c61d8626d4a1286b7a7af4e7a73d5c113098a9d13b4a312d7e53541c434",
+                    "issuer_split.csv": "756196c8edb3653316371508a6bc399f82aabf2cf38e03f3186c9b6122bb473e",
+                    "fold_indices.npz": "06deee7e443d2f0b93d7c348fe2e66c79c78d935724300b2d80170f4dc85296b",
+                    "feature_config.json": "14bd7ae4d6d4337eb3c7832ae58a4899925f1b6e2c8a8efbb6c1b78fedfb6843"
+                }
+            },
+            "tune_2023": {
+                "historical_mean": 0.0021309242781355265,
+                "fit_rows": 300000,
+                "evaluation_rows": 46550,
+                "max_fit_target_date": "2022-12-30",
+                "sample_hash": "966174a54a904b9c0f90b0984a997f565fcf54d124873eb1a9e80c56ddae2179",
+                "source_hashes": {
+                    "engineered_features.parquet": "54512c61d8626d4a1286b7a7af4e7a73d5c113098a9d13b4a312d7e53541c434",
+                    "issuer_split.csv": "756196c8edb3653316371508a6bc399f82aabf2cf38e03f3186c9b6122bb473e",
+                    "fold_indices.npz": "06deee7e443d2f0b93d7c348fe2e66c79c78d935724300b2d80170f4dc85296b",
+                    "feature_config.json": "14bd7ae4d6d4337eb3c7832ae58a4899925f1b6e2c8a8efbb6c1b78fedfb6843"
+                }
+            }
+        },
+        "machine": "arm64",
+        "packages": {
+            "numpy": "1.26.4",
+            "pandas": "2.3.3",
+            "scikit-learn": "1.6.1",
+            "tensorflow": "2.16.2",
+            "keras": "3.10.0"
+        },
+        "code_hashes": {
+            "model_training.py": "57252ecfc0f453b9ac7c7160ca8aee56cac59c20844c8c350abccb759b016406",
+            "preprocessing.py": "5873bf037774a2271fad2e0650b6e31ab755939a90f1bc9254bb124fdebc564e",
+            "evaluation.py": "1b833afcfbd8b2a0e1b3323626106e20a88318fdd069d2fa18bf7ebac97271b0"
+        }
+    }
+}

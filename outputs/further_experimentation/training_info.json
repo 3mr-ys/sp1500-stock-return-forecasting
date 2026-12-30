@@ -1,0 +1,23 @@
+{
+    "family": "LSTM",
+    "settings": {
+        "units": 64,
+        "learning_rate": 0.0003,
+        "dropout": 0.1,
+        "batch_size": 1024
+    },
+    "fit_rows": 600000,
+    "seed": 42,
+    "cutoff": "2024-01-01",
+    "best_epoch": 1,
+    "parameters": 17985,
+    "fit_seconds": 19.700134915998206,
+    "historical_mean": 0.0021186442473557433,
+    "sample_hash": "735db7d382473fc32c45bc88032b5bddcde973cac88b601f00d125ff97ad3fc6",
+    "source_hashes": {
+        "engineered_features.parquet": "54512c61d8626d4a1286b7a7af4e7a73d5c113098a9d13b4a312d7e53541c434",
+        "issuer_split.csv": "756196c8edb3653316371508a6bc399f82aabf2cf38e03f3186c9b6122bb473e",
+        "fold_indices.npz": "06deee7e443d2f0b93d7c348fe2e66c79c78d935724300b2d80170f4dc85296b",
+        "feature_config.json": "14bd7ae4d6d4337eb3c7832ae58a4899925f1b6e2c8a8efbb6c1b78fedfb6843"
+    }
+}

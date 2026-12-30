@@ -1,0 +1,26 @@
+{
+    "family": "GB",
+    "settings": {
+        "learning_rate": 0.05,
+        "max_iter": 50,
+        "max_depth": 2,
+        "min_samples_leaf": 500,
+        "l2_regularization": 10.0
+    },
+    "fit_rows": 600000,
+    "seed": 42,
+    "cutoff": "2025-01-01",
+    "best_epoch": null,
+    "fit_seconds": 3.0618949169293046,
+    "candidate_id": "GB_08",
+    "version": "V1",
+    "fit_sample_hash": "8d3cada014e11c8d203c03833546a6a0c2db79253651d3f5ba378c56235f7b0c",
+    "source_hashes": {
+        "engineered_features.parquet": "54512c61d8626d4a1286b7a7af4e7a73d5c113098a9d13b4a312d7e53541c434",
+        "issuer_split.csv": "756196c8edb3653316371508a6bc399f82aabf2cf38e03f3186c9b6122bb473e",
+        "fold_indices.npz": "06deee7e443d2f0b93d7c348fe2e66c79c78d935724300b2d80170f4dc85296b",
+        "feature_config.json": "14bd7ae4d6d4337eb3c7832ae58a4899925f1b6e2c8a8efbb6c1b78fedfb6843"
+    },
+    "model_hash": "e37877fa272b1987c7b43f53de9bd31af709b3ca7e4143be11a7f1346d4a6ed2",
+    "preprocessing_hash": "2240c07a80507ba955c1914064abfeff20c7a7eb18be9df60dca0fd75d4919ec"
+}

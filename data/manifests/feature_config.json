@@ -1,0 +1,26 @@
+{
+    "V1_features": [
+        "ret_1",
+        "ret_5",
+        "ret_21",
+        "ret_63",
+        "ret_252"
+    ],
+    "V2_features": [
+        "ret_1",
+        "ret_5",
+        "ret_21",
+        "ret_63",
+        "ret_252",
+        "volume_ratio",
+        "vol_5",
+        "vol_21",
+        "vol_63",
+        "drawdown_63"
+    ],
+    "window": 21,
+    "forecast_horizon": 5,
+    "required_history": 272,
+    "primary_samples": 4569548,
+    "strict_samples": 4534872
+}

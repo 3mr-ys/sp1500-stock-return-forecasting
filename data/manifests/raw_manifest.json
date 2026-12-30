@@ -1,0 +1,26 @@
+[
+    {
+        "file": "source1_sp1500_constituents.csv",
+        "size_bytes": 78788,
+        "size_MB": 0.078788,
+        "sha256": "12945cde20a6a03b718d6080f8a867f707c3eb6d89ceb97669f1e9848c3564c2"
+    },
+    {
+        "file": "source2_yahoo_prices_volume.parquet",
+        "size_bytes": 52578498,
+        "size_MB": 52.578498,
+        "sha256": "aaac5d194e68b76305e294861899c95415493b10f2b53eebe1d3e16f1d2b7ec3"
+    },
+    {
+        "file": "source3_yahoo_shares.csv",
+        "size_bytes": 24065,
+        "size_MB": 0.024065,
+        "sha256": "7fc27734f4b86102e1d426888c117677fa46b39c75c7c24b339159ca664e1628"
+    },
+    {
+        "file": "source4_yahoo_spy_calendar.parquet",
+        "size_bytes": 37023,
+        "size_MB": 0.037023,
+        "sha256": "11354bba2d5e5b3b08873737efdfd503adf474b8cc7ba632c47ae140908eb470"
+    }
+]

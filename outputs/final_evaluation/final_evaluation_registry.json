@@ -1,0 +1,116 @@
+{
+    "selected_models": {
+        "RF": {
+            "candidate_id": "RF_05",
+            "version": "V1",
+            "settings": {
+                "n_estimators": 150,
+                "max_depth": 4,
+                "min_samples_leaf": 200,
+                "max_features": 0.66,
+                "max_samples": 0.3
+            },
+            "pooled_RMSE": 0.05297905476066157,
+            "Skill_HM": -0.0018525676928973223,
+            "fixed_epochs": null
+        },
+        "GB": {
+            "candidate_id": "GB_08",
+            "version": "V1",
+            "settings": {
+                "learning_rate": 0.05,
+                "max_iter": 50,
+                "max_depth": 2,
+                "min_samples_leaf": 500,
+                "l2_regularization": 10.0
+            },
+            "pooled_RMSE": 0.05296236224853759,
+            "Skill_HM": -0.0012213445947000245,
+            "fixed_epochs": null
+        },
+        "LSTM": {
+            "candidate_id": "LSTM_07",
+            "version": "V1",
+            "settings": {
+                "units": 64,
+                "learning_rate": 0.0003,
+                "dropout": 0.1,
+                "batch_size": 1024
+            },
+            "pooled_RMSE": 0.0529198298492049,
+            "Skill_HM": 0.00038610813853368064,
+            "fixed_epochs": 1
+        }
+    },
+    "base_family": "LSTM",
+    "shrinkage_parameters": {
+        "base_family": "LSTM",
+        "feature_version": "V1",
+        "base_settings": {
+            "units": 64,
+            "learning_rate": 0.0003,
+            "dropout": 0.1,
+            "batch_size": 1024
+        },
+        "fixed_epochs": 1,
+        "seed": 42,
+        "volatility_feature": "vol_21",
+        "volatility_threshold": 0.016515671275556087,
+        "threshold_source": "pre_2024_fitting_sample",
+        "weight_grid": [
+            0.0,
+            0.25,
+            0.5,
+            0.75,
+            1.0
+        ],
+        "calibration_period": "2024",
+        "calibration_rows": 46930,
+        "first_half_weights": {
+            "constant_weight": 0.0,
+            "low_weight": 0.0,
+            "high_weight": 0.25,
+            "regime_supported": true
+        },
+        "final_weights": {
+            "constant_weight": 0.0,
+            "low_weight": 0.0,
+            "high_weight": 0.0,
+            "regime_supported": true
+        },
+        "development_regime_improvement_pct": -0.03364684376441218,
+        "source_hashes": {
+            "engineered_features.parquet": "54512c61d8626d4a1286b7a7af4e7a73d5c113098a9d13b4a312d7e53541c434",
+            "issuer_split.csv": "756196c8edb3653316371508a6bc399f82aabf2cf38e03f3186c9b6122bb473e",
+            "fold_indices.npz": "06deee7e443d2f0b93d7c348fe2e66c79c78d935724300b2d80170f4dc85296b",
+            "feature_config.json": "14bd7ae4d6d4337eb3c7832ae58a4899925f1b6e2c8a8efbb6c1b78fedfb6843"
+        }
+    },
+    "methods": [
+        "B_ZERO",
+        "B_HM",
+        "RF",
+        "GB",
+        "LSTM",
+        "Constant_Shrinkage",
+        "Regime_Shrinkage"
+    ],
+    "seed": 42,
+    "fit_rows": 600000,
+    "evaluation_rows": 89006,
+    "source_hashes": {
+        "engineered_features.parquet": "54512c61d8626d4a1286b7a7af4e7a73d5c113098a9d13b4a312d7e53541c434",
+        "issuer_split.csv": "756196c8edb3653316371508a6bc399f82aabf2cf38e03f3186c9b6122bb473e",
+        "fold_indices.npz": "06deee7e443d2f0b93d7c348fe2e66c79c78d935724300b2d80170f4dc85296b",
+        "feature_config.json": "14bd7ae4d6d4337eb3c7832ae58a4899925f1b6e2c8a8efbb6c1b78fedfb6843"
+    },
+    "fit_sample_hash": "8d3cada014e11c8d203c03833546a6a0c2db79253651d3f5ba378c56235f7b0c",
+    "evaluation_sample_hash": "7af0666496e31d51036e9eac67b817a821bef700b476cc2ac8257252707a0145",
+    "bootstrap_replicates": 2000,
+    "bootstrap_block_lengths": [
+        10,
+        20,
+        60
+    ],
+    "bootstrap_seed": 20261202
+}

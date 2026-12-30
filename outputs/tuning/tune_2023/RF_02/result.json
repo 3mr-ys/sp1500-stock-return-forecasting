@@ -1,0 +1,25 @@
+{
+    "signature": "cbe00f2f631193d079a261a3347ee7ad0b24f1b052f714628f2034a8c1152057",
+    "record": {
+        "Fold": "tune_2023",
+        "Family": "RF",
+        "Version": "V1",
+        "Candidate": "RF_02",
+        "Is_default": false,
+        "Fit_rows": 300000,
+        "Best_epoch": null,
+        "Fit_seconds": 172.4729531670455,
+        "n": 46550,
+        "SSE": 101.30873516524225,
+        "RMSE": 0.04665128426566314,
+        "MAE": 0.03398096506886302,
+        "Skill_ZERO": 0.004142875261797352,
+        "Skill_HM": 0.0013295428396562503
+    },
+    "artifact_hashes": {
+        "predictions.parquet": "67027c64621bf0e8c1ae08adc9ca6d02419e916fb1322db76eae083cda22ec14",
+        "preprocessing.json": "16317377f5ceee516a45f46529c39db41caa7d6d6cd3b63fab62357e969e500f",
+        "training_info.json": "573cac423c9973f11418485bef941973c31daf46c17f29a57a02764a0e59efd9",
+        "model.joblib": "f378ca01d0e2b03b3830c60e2ef3250d26a68a61cc4814a341dc15e713b2b538"
+    }
+}

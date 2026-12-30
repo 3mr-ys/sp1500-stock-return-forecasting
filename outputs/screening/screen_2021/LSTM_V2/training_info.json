@@ -1,0 +1,27 @@
+{
+    "family": "LSTM",
+    "settings": {
+        "units": 32,
+        "learning_rate": 0.001,
+        "dropout": 0.0,
+        "batch_size": 1024
+    },
+    "fit_rows": 100000,
+    "seed": 42,
+    "cutoff": "2021-01-01",
+    "best_epoch": 1,
+    "gradient_rows": 94134,
+    "stopping_rows": 5639,
+    "stopping_start": "2020-07-06T00:00:00.000000000",
+    "executed_epochs": 6,
+    "validation_loss": [
+        1.2739886045455933,
+        1.2793920040130615,
+        1.284094214439392,
+        1.2951334714889526,
+        1.3032019138336182,
+        1.311739444732666
+    ],
+    "parameters": 5537,
+    "fit_seconds": 15.823758833110332
+}

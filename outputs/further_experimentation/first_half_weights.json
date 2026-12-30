@@ -1,0 +1,7 @@
+{
+    "volatility_threshold": 0.016515671275556087,
+    "constant_weight": 0.0,
+    "low_weight": 0.0,
+    "high_weight": 0.25,
+    "regime_supported": true
+}

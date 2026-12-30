@@ -1,0 +1,25 @@
+{
+    "signature": "cbe00f2f631193d079a261a3347ee7ad0b24f1b052f714628f2034a8c1152057",
+    "record": {
+        "Fold": "tune_2022",
+        "Family": "LSTM",
+        "Version": "V1",
+        "Candidate": "LSTM_03",
+        "Is_default": false,
+        "Fit_rows": 300000,
+        "Best_epoch": 1,
+        "Fit_seconds": 92.59492654213682,
+        "n": 46740,
+        "SSE": 162.62837397183606,
+        "RMSE": 0.05898666000416957,
+        "MAE": 0.04299619348213808,
+        "Skill_ZERO": -0.023561611353535072,
+        "Skill_HM": -0.016956584492485494
+    },
+    "artifact_hashes": {
+        "predictions.parquet": "4244e66ffbc2fdf57e22f8159243d1ca7babb5790d4f523ef70bba71302f7c0c",
+        "preprocessing.json": "f99ce46e88e9bf33273ca9ca8fde412acbf9028b503b834e1e1c5d44cdf032f0",
+        "training_info.json": "834c232274458c29639c2330537731aa2ce7203694835e4dbc9eb39c7aac7a0a",
+        "model.keras": "b7ce80d8064f0b669970fd3d7c3dd82dd958691515a1d3078e255a4f401e20e6"
+    }
+}
